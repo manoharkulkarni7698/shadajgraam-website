@@ -233,6 +233,24 @@ header.scrolled .brand img{height:42px}
 .info div{display:flex;gap:8px;align-items:center}
 .cause{border-left:3px solid var(--gold);padding:6px 0 6px 16px;color:#F6D8B8;margin-bottom:28px}
 
+/* ============ MUSIC FOR A CAUSE ============ */
+.cause-sec{background:linear-gradient(180deg,var(--sand),var(--cream))}
+.cause-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.cause-photo{position:relative;margin:0}
+.cause-photo .fr{position:relative}
+.cause-photo .fr:before{content:"";position:absolute;inset:-14px;border:1.5px solid rgba(232,100,44,.35);border-radius:32px;pointer-events:none}
+.cause-photo img{display:block;width:100%;border-radius:22px;box-shadow:0 30px 70px rgba(92,46,42,.25)}
+.cause-badge{position:absolute;left:18px;top:18px;background:rgba(30,12,10,.8);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--gold);font-weight:600;font-size:13px;letter-spacing:.06em;padding:8px 14px;border-radius:30px}
+.cause-photo figcaption{margin-top:22px;font-size:14px;color:var(--muted);text-align:center}
+.cause-quote{border-left:3px solid var(--orange);padding:6px 0 6px 16px;color:var(--brown);margin:22px 0 24px;font-size:16.5px}
+.causes{display:grid;gap:12px;margin-bottom:30px}
+.cz{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 10px 26px rgba(92,46,42,.08);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.cz:hover{transform:translateX(6px);box-shadow:0 14px 32px rgba(92,46,42,.14)}
+.cz .ic{width:46px;height:46px;flex:none;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,rgba(242,181,68,.28),rgba(232,100,44,.18))}
+.cz b{display:block;font-size:15.5px;font-weight:600;color:var(--ink)}
+.cz small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+@media (max-width:900px){.cause-grid{grid-template-columns:1fr;gap:48px}}
+
 /* ============ JOURNEY ============ */
 .journey-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
 .year{display:flex;align-items:center;gap:18px;margin:56px 0 24px}
@@ -390,6 +408,7 @@ footer{background:#140807;color:rgba(255,246,234,.75);padding:56px 0 30px;font-s
       <a href="#about">About</a>
       <a href="#committee">Committee</a>
       <a href="#highlights">Highlights</a>
+      <a href="#cause">Music for a Cause</a>
       <a href="#journey">Our Journey</a>
       <a href="#support">Support Us</a>
       <a href="#contact">Contact</a>
@@ -550,8 +569,31 @@ footer{background:#140807;color:rgba(255,246,234,.75);padding:56px 0 30px;font-s
         <div>📅 Held on Mon, 28 Dec 2026</div>
         <div>📍 Mini Theatre, Ravindra Natya Mandir, Prabhadevi, Mumbai</div>
       </div>
-      <p class="cause">Our contribution from the evening was handed over to Hon. Adv. Ashish Shelar ji for the Chief Minister's Relief Fund. Presented under the Dept. of Cultural Affairs initiative “चला… कलेला सेवेशी जोडू या!”, through the P. L. Deshpande Maharashtra Kala Academy.</p>
+      <p class="cause">In support of the drought-affected farmers of Maharashtra, through the Chief Minister's Relief Fund. Presented under the Dept. of Cultural Affairs initiative “चला… कलेला सेवेशी जोडू या!”, through the P. L. Deshpande Maharashtra Kala Academy.</p>
       <a class="btn btn-primary" href="#journey" data-open="8th Nerve – Echoes of Shakti">View concert photos <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MUSIC FOR A SOCIAL CAUSE ================= -->
+<section class="cause-sec" id="cause">
+  <div class="wrap cause-grid">
+    <figure class="cause-photo reveal">
+      <div class="fr"><img src="cause-cm-relief-fund.jpg" alt="Shadaj Graam Foundation team handing over the 8th Nerve contribution to Hon. Adv. Ashish Shelar ji for the Chief Minister's Relief Fund" loading="lazy">
+      <span class="cause-badge">🌾 For Maharashtra's farmers</span></div>
+      <figcaption>Handing over our 8th Nerve contribution to Hon. Adv. Ashish Shelar ji for the Chief Minister's Relief Fund · 28 Dec 2026</figcaption>
+    </figure>
+    <div class="reveal d2">
+      <div class="kicker">Music for a Social Cause</div>
+      <h2>When music <em>serves society</em></h2>
+      <p class="lead">We believe music can give back. With 8th Nerve – Echoes of Shakti, an evening of music became support for the drought-affected farmers of Maharashtra.</p>
+      <div class="cause-quote">Our contribution from the concert was handed over to <b>Hon. Adv. Ashish Shelar ji</b> for the <b>Chief Minister's Relief Fund</b>.</div>
+      <div class="causes">
+        <div class="cz"><span class="ic">🌾</span><div><b>Drought-affected farmers</b><small>8th Nerve – Echoes of Shakti · Mumbai, Dec 2026</small></div></div>
+        <div class="cz"><span class="ic">🏡</span><div><b>Senior citizens</b><small>Swardhara · live music at an old age home, Titwala, Nov 2025</small></div></div>
+        <div class="cz"><span class="ic">🎓</span><div><b>Young artists</b><small>Aarambh · a first stage for students of music, 2025 &amp; 2026</small></div></div>
+      </div>
+      <a class="btn btn-primary" href="#support">Support our next cause <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -577,7 +619,7 @@ footer{background:#140807;color:rgba(255,246,234,.75);padding:56px 0 30px;font-s
     <div class="year reveal"><b>2026</b></div>
     <div class="cgrid">
       <article class="concert reveal d1" data-title="Aarambh 2026"><button class="im" aria-label="Open Aarambh 2026 photos"><img src="gallery-c7-1.jpg" alt="Aarambh 2026 – photo 1" loading="lazy" class=on><img src="gallery-c7-2.jpg" alt="Aarambh 2026 – photo 2" loading="lazy"><img src="gallery-c7-3.jpg" alt="Aarambh 2026 – photo 3" loading="lazy"><img src="gallery-c7-4.jpg" alt="Aarambh 2026 – photo 4" loading="lazy"><span class="no">07</span><span class="cnt">📷 4</span><span class="dots"><i class=on></i><i></i><i></i><i></i></span><span class="view">View photos</span></button><div class="b"><h3>Aarambh 2026</h3><p>Our annual student showcase returns.</p><div class="meta">31 May · Dadar, Mumbai</div></div></article>
-      <article class="concert reveal d2" data-title="8th Nerve – Echoes of Shakti"><button class="im" aria-label="Open 8th Nerve – Echoes of Shakti photos"><img src="gallery-c8-1.jpg" alt="8th Nerve – On stage at Ravindra Natya Mandir" loading="lazy" data-credit="Maharudra" class=on><img src="gallery-c8-2.jpg" alt="8th Nerve – Concert poster" loading="lazy"><img src="gallery-c8-3.jpg" alt="8th Nerve – Manas Kumar, violin" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-4.jpg" alt="8th Nerve – Abhay Nayampally, guitar" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-5.jpg" alt="8th Nerve – Tanay Rege, tabla" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-6.jpg" alt="8th Nerve – Satish Krishnamurthy, mridangam" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-7.jpg" alt="8th Nerve – The full band in performance" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-8.jpg" alt="8th Nerve – Manas Kumar, violin" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-9.jpg" alt="8th Nerve – Abhay Nayampally, guitar" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-10.jpg" alt="8th Nerve – Tanay Rege, tabla" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-11.jpg" alt="8th Nerve – Satish Krishnamurthy, with the audience" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-12.jpg" alt="8th Nerve – The artists after the concert" loading="lazy" data-credit="Maharudra"><span class="no">08</span><span class="cnt">📷 12</span><span class="dots"><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="view">View photos</span></button><div class="b"><h3>8th Nerve – Echoes of Shakti</h3><p>A thematic instrumental concert for Maharashtra's drought-affected farmers.</p><div class="meta">28 Dec · Prabhadevi, Mumbai</div></div></article>
+      <article class="concert reveal d2" data-title="8th Nerve – Echoes of Shakti"><button class="im" aria-label="Open 8th Nerve – Echoes of Shakti photos"><img src="gallery-c8-1.jpg" alt="8th Nerve – On stage at Ravindra Natya Mandir" loading="lazy" data-credit="Maharudra" class=on><img src="gallery-c8-2.jpg" alt="8th Nerve – Concert poster" loading="lazy"><img src="gallery-c8-3.jpg" alt="8th Nerve – Manas Kumar, violin" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-4.jpg" alt="8th Nerve – Abhay Nayampally, guitar" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-5.jpg" alt="8th Nerve – Tanay Rege, tabla" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-6.jpg" alt="8th Nerve – Satish Krishnamurthy, mridangam" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-7.jpg" alt="8th Nerve – The full band in performance" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-8.jpg" alt="8th Nerve – Manas Kumar, violin" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-9.jpg" alt="8th Nerve – Abhay Nayampally, guitar" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-10.jpg" alt="8th Nerve – Tanay Rege, tabla" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-11.jpg" alt="8th Nerve – Satish Krishnamurthy, with the audience" loading="lazy" data-credit="Maharudra"><img src="gallery-c8-12.jpg" alt="8th Nerve – The artists after the concert" loading="lazy" data-credit="Maharudra"><img src="cause-cm-relief-fund.jpg" alt="8th Nerve – Contribution handed over to Hon. Adv. Ashish Shelar ji for the CM's Relief Fund" loading="lazy"><span class="no">08</span><span class="cnt">📷 13</span><span class="dots"><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="view">View photos</span></button><div class="b"><h3>8th Nerve – Echoes of Shakti</h3><p>A thematic instrumental concert for Maharashtra's drought-affected farmers.</p><div class="meta">28 Dec · Prabhadevi, Mumbai</div></div></article>
     </div>
   </div>
 </section>
@@ -625,7 +667,7 @@ footer{background:#140807;color:rgba(255,246,234,.75);padding:56px 0 30px;font-s
     <div class="f-top">
       <div class="f-brand"><img src="emblem.png" alt=""><div><b>Shadaj Graam Foundation</b><small class="dev">संगीतम्&nbsp; संस्कृतिः&nbsp; सङ्गमः</small></div></div>
       <div class="social"><a class="ig" href="https://www.instagram.com/shadajgraam" target="_blank" rel="noopener" aria-label="Shadaj Graam Foundation on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.25" fill="#fff"/></svg></a><a class="fb" href="https://www.facebook.com/shadajgraam" target="_blank" rel="noopener" aria-label="Shadaj Graam Foundation on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.03.28-1.73 1.76-1.73Z"/></svg></a></div>
-      <div class="f-links"><a href="#about">About</a><a href="#committee">Committee</a><a href="#highlights">Highlights</a><a href="#journey">Journey</a><a href="#support">Support</a><a href="#contact">Contact</a></div>
+      <div class="f-links"><a href="#about">About</a><a href="#committee">Committee</a><a href="#highlights">Highlights</a><a href="#cause">Causes</a><a href="#journey">Journey</a><a href="#support">Support</a><a href="#contact">Contact</a></div>
     </div>
     <div class="f-bot">
       <span>Registered Non-Profit · Regd. No. Thane/0000754/2024</span>
